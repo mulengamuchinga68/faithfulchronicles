@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Contact on Faithful Chronicles</title>
+    <link>http://localhost:1313/tags/contact/</link>
+    <description>Recent content in Contact on Faithful Chronicles</description>
+    <generator>Hugo -- 0.152.2</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 03 Dec 2025 07:02:46 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/contact/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Contact</title>
+      <link>http://localhost:1313/contact/</link>
+      <pubDate>Wed, 03 Dec 2025 07:02:46 +0000</pubDate>
+      <guid>http://localhost:1313/contact/</guid>
+      <description>&lt;p&gt;I am happy to hear from you! you can reach me via the following channels:&lt;/p&gt;
+&lt;p&gt;Email: &lt;a href=&#34;mailto:ancientla68@gmail.com&#34;&gt;wechristian68@gmail.com&lt;/a&gt;
+Tel: +260765122660&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
